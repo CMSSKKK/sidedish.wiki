@@ -5,7 +5,7 @@
 
 ## Branch 구조
 ~~~
-└── team-10
+└── team-04
    └── dev
         ├── dev-BE
         │    ├── feature/be/-
