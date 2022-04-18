@@ -4,8 +4,9 @@
 - 회고 및 공유: 오후 5시 30분 (회의도 진행가능)
 
 ## Branch 구조
-~~~
+```
 └── team-04
+   └── deploy
    └── dev
         ├── dev-BE
         │    ├── feature/be/-
@@ -13,9 +14,10 @@
         └── dev-FE
              ├── feature/fe/-
              └── feature/fe/-
-~~~
+```
 
 - `team-04`: 최종 PR 머지되면 upstream에서 pull
+- `deploy`: 목표한 기능이 완성되면, merge해서 배포
 - `dev`: 1,2,3차 PR FE/BE 모두 merge되면 upstream을 통한 rebase
 - `dev-BE`, `dev-FE`: 각 파트별 upstream으로 PR 보내는 브랜치
 - `feature`: 기능 개발 후 `dev-BE`, `dev-FE`브랜치로 pr 혹은 merge (팀원끼리 리뷰)
