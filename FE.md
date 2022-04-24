@@ -10,6 +10,8 @@ SideDish 2주차 할 일 정리
 
 ### To Do
 
+- [ ] 실제 API 비동기 요청
+
 - [ ] Popup 기능 논의
 
 - [ ] Popup 기능 구현
