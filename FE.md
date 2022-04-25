@@ -33,4 +33,6 @@ SideDish 2주차 할 일 정리
 
 - [ ] 로그인 기능 논의
 
+- [ ] PPT 제작
+
 - [ ] Clean Code 적용
