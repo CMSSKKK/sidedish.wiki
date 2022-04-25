@@ -4,7 +4,7 @@ SideDish 2주차 할 일 정리
 
 - [x] Git rebase & Branch 작업
 
-- [ ] PR 리뷰 수정
+- [x] PR 리뷰 수정
 
 - [ ] Slider 기능 구현
 
