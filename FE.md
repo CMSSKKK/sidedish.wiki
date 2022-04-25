@@ -2,7 +2,7 @@ SideDish 2주차 할 일 정리
 
 ### 04-25 월요일 
 
-- [ ] Git rebase & Branch 작업
+- [x] Git rebase & Branch 작업
 
 - [ ] PR 리뷰 수정
 
