@@ -4,6 +4,8 @@ SideDish 2주차 할 일 정리
 
 - [ ] Git rebase & Branch 작업
 
+- [ ] PR 리뷰 수정
+
 - [ ] Slider 기능 구현
 
 - [ ] PPT 논의 (목차 정리)
